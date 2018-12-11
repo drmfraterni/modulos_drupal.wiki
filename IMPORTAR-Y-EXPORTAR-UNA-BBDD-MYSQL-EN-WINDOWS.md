@@ -2,7 +2,7 @@
 
 ## EXPORTAR BASE DE DATOS.
 
-utilizamos el comando mysqldump.
+`utilizamos el comando mysqldump.`
 
 Primero nos situamos en el directorio donde tengo el mysql. Por ejemplo.
 
