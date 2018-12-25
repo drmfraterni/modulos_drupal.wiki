@@ -36,11 +36,11 @@ use db3089074_dircaibea;
 
 Ahora tenemos que importar la copia de seguridad
 
-SOURCE c:\xampp\htdocs\svn_dircaibea\sql\db3089074_dircaibea.sql
+SOURCE c:\xampp\htdocs\my_directorio\sql\db3089074.sql
 
-SOURCE c:\TRABAJO\ojs\ojs_isciii\Dump20161115.sql
+SOURCE c:\TRABAJO\ojs\my_directorio\Dump20161115.sql
 
-SOURCE C:\xampp\htdocs\boulderzonealcala\bbdd\boulderzvodrupal.sql
+SOURCE C:\xampp\htdocs\my_directorio\bbdd\boulderzvodrupal.sql
 
 
 
