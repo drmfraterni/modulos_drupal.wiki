@@ -24,25 +24,25 @@ Lo que nos falta por hacer ahora es que cuando escribamos la url http://www.domi
 A continuación editaremos el fichero **httpd-vhosts.conf** que se encuentra en la carpeta \xampp\apache\conf\extra\httpd-vhosts.conf
     Añadiremos las siguientes instrucciones al final del fichero adaptando las rutas y letras de unidad a nuestra propia configuración:
 
-`NameVirtualHost *:80`
+NameVirtualHost *:80
 
-`<VirtualHost *:80>`
-	`DocumentRoot "E:/xampp/htdocs"`
-	`ServerName localhost`
-`</VirtualHost>`
+<VirtualHost *:80>
+	DocumentRoot "E:/xampp/htdocs"
+	ServerName localhost
+</VirtualHost>
 
-`<VirtualHost *:80>`
-    `DocumentRoot "E:/xampp/htdocs/web"`
-    `ServerName www.veiga.local`
-    `ServerAlias veiga.local`
-    `<Directory "E:/xampp/htdocs/web">`
-        `AllowOverride All`
-        `Require all Granted`
-        `# En versiones anteriores de Apache 2.4 poner estas directivas en lugar de las 2 anteriores.`
-        `# Order allow,deny`
-        `# Allow from all`
-    `</Directory>`
-`</VirtualHost>`
+<VirtualHost *:80>
+    DocumentRoot "E:/xampp/htdocs/web"
+    ServerName www.veiga.local
+    ServerAlias veiga.local
+    <Directory "E:/xampp/htdocs/web">
+        AllowOverride All
+        Require all Granted
+        # En versiones anteriores de Apache 2.4 poner estas directivas en lugar de las 2 anteriores.
+        # Order allow,deny
+        # Allow from all
+    </Directory>
+</VirtualHost>
 
 7. Grabaremos el fichero y reiniciaremos el servidor Apache desde el XAMPP Control.
 
