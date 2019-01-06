@@ -9,9 +9,9 @@ Si queremos configurar nuestro servidor virtual en XAMPP para que siga la misma 
 Para ello en Windows 8.1 tendremos que editar el fichero hosts.
 
 * Accederemos a la carpeta: C:\Windows\System32\drivers\etc
-*     Copiaremos el fichero hosts al escritorio y lo editaremos.
-*     Añadiremos la siguiente entrada al final del fichero: 127.0.0.1 www.dominio.local
-*     Grabamos el fichero y lo pegaremos de nuevo en la carpeta: C:\Windows\System32\drivers\etc sobreescribiendo el actual.
+* Copiaremos el fichero hosts al escritorio y lo editaremos.
+* Añadiremos la siguiente entrada al final del fichero: 127.0.0.1 www.dominio.local
+* Grabamos el fichero y lo pegaremos de nuevo en la carpeta: C:\Windows\System32\drivers\etc sobreescribiendo el actual.
 
 A partir de este momento cuando queramos acceder al www.dominio.local nuestro equipo se conectará a nuestro servidor localhost.
 Creación del servidor virtual www.dominio.local en Apache y XAMPP
