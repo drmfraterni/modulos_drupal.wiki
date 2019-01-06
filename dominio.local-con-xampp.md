@@ -1,6 +1,6 @@
 FUENTES: 
-https://manuais.iessanclemente.net/index.php/XAMPP_configuraci%C3%B3n_Servidor_Virtual_www.dominio.local
-https://www.youtube.com/watch?v=cI_1ULqzdx4
+* https://manuais.iessanclemente.net/index.php/XAMPP_configuraci%C3%B3n_Servidor_Virtual_www.dominio.local
+* https://www.youtube.com/watch?v=cI_1ULqzdx4
 
 # Configuración de fichero hosts
 
