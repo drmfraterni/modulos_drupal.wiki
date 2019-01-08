@@ -1,4 +1,5 @@
-$ drush cr                 			para limpiar caché
+        //COMANDOS GENERALES
+        $ drush cr                 			para limpiar caché
 	$ drush en [módulo]        			para artivar un módulo
 	$ drush en muprespa_pruebas			ejemplo de activación de módulos.
 	$ drush pm-uninstall [módulo]			para desinstalar un módulo.
