@@ -6,3 +6,6 @@ https://openclassrooms.com/en/courses/3325491-descubre-bootstrap/3335192-compone
 
 https://webgenio.com/blog/28-tablas-css-ajax-con-efectos-increibles/
 
+videos con bootstrap
+https://mdbootstrap.com/plugins/jquery/video/
+
