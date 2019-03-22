@@ -32,6 +32,8 @@ AUDITAR SEO http://marketing.designplus.co/guia-como-crear-una-estrategia-seo#1_
 
 BIDI Y SEGUIENTO EN GOOGLE ANALYTICS	
 
+Para GENERAR QR: http://www.codigos-qr.com/generador-de-codigos-qr/
+
 https://webysocialmedia.es/seguimiento-de-codigos-qr-con-google-analytics/
 
 https://www.youtube.com/watch?v=2Y5s5vU2rpQ
