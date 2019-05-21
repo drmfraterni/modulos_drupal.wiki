@@ -12,3 +12,4 @@
     ]);
 
 $node->save();
+$nid = $node->id();
