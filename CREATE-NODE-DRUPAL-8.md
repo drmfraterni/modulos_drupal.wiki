@@ -23,16 +23,16 @@
 
 // OTRA MANERA DE CREAR NODO
 
-`$node = Node::create ( array (`
-      `'type' => 'noticia',`
-      `'title' => $titulo,`
-      `'body' => $data [6],`
-      `'langcode' => 'es',`
-      `'uid' => '1',`
-      `'status' => 1,`
-      `'field_news_date' => date ( 'Y-m-d', strtotime ( $data [3] ) ),`
-      `'field_author' => $autor,`
-      `'field_news_category' => $categorias [$data [16]],`
-      `'field_links' => $enlace,`
-      `'field_images_gallery' => $imgs `
-    `) );`
+$node = Node::create ( array (
+      'type' => 'noticia',
+      'title' => $titulo,
+      'body' => $data [6],
+      'langcode' => 'es',
+      'uid' => '1',
+      'status' => 1,
+      'field_news_date' => date ( 'Y-m-d', strtotime ( $data [3] ) ),
+      'field_author' => $autor,
+      'field_news_category' => $categorias [$data [16]],
+      'field_links' => $enlace,
+      'field_images_gallery' => $imgs
+    ) );`
