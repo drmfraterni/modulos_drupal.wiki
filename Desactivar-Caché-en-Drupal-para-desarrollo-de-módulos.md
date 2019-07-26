@@ -17,11 +17,12 @@ Descomenta estas líneas en 'settings.local.php'  para desactivar las caché de 
 
 Por último, edita el archivo 'development.services.yml' situado en el directorio 'sites' y añade las siguientes líneas para desactivar la caché de twig:
 
-`parameters:   `
-	`twig.config:     `
+`parameters:`
 
-	`debug: true     `
+	`twig.config: `
 
-	`auto_reload: true     `
+	`debug: true `
 
-	`cache: false`
+	`auto_reload: true`
+
+        `cache: false`
