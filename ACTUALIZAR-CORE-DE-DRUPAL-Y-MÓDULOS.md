@@ -11,28 +11,28 @@ https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-dru
 
 ~~~
 Opciones de actualización - manual - Drush - composer
-[https://www.drupal.org/docs/8/update/updating-drupal-8-overview-of-options](https://www.drupal.org/docs/8/update/updating-drupal-8-overview-of-options)
+https://www.drupal.org/docs/8/update/updating-drupal-8-overview-of-options
 ~~~
 
 ***
 
-Manual - [https://www.drupal.org/docs/8/update/update-core-manually](https://www.drupal.org/docs/8/update/update-core-manually)
+Manual - https://www.drupal.org/docs/8/update/update-core-manually
 
 ***
 ~~~
 Drush - Actualización del CORE de drupal y de los módulos.
-[https://www.drupal.org/docs/8/update/update-core-via-drush](https://www.drupal.org/docs/8/update/update-core-via-drush)
+https://www.drupal.org/docs/8/update/update-core-via-drush
 ~~~
 
 ***
 
 ~~~
 Composer - Actualización del CORE de drupal y de los módulos.
-[https://www.drupal.org/docs/8/update/update-core-via-composer](https://www.drupal.org/docs/8/update/update-core-via-composer)
+https://www.drupal.org/docs/8/update/update-core-via-composer
 ~~~
 
 ***
 ~~~
 Actualización de Modulos.
-[https://www.drupal.org/docs/8/update/update-modules](https://www.drupal.org/docs/8/update/update-modules)
+https://www.drupal.org/docs/8/update/update-modules
 ~~~
