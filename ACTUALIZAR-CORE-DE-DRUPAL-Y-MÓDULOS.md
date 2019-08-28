@@ -1,6 +1,8 @@
 CREAR UN NUEVO PROYECTO DE DRUPAL CON SUS DEPENDENCIAS CON COMPOSER.
-
 https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
+
+***
+
 OPCIONES DE ACTUALIZACIÓN DEL CORE Y DE LOS MÓDULOS DE DRUPAL
 1. MANUAL.
 2. DRUSH.
