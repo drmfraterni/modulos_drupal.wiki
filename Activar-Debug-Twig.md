@@ -13,7 +13,10 @@ https://www.drupal.org/docs/8/theming/twig/debugging-twig-templates
 2. Deshabilitar la Cache
 
 	En el archivo sites/default/settings.local.php file, descomentar las siguientes líneas.
-	$settings[‘cache’][‘bins’][‘render’] = ‘cache.backend.null’;
+	$settings['container_yamls'][] = DRUPAL_ROOT . '/sites/development.services.yml';
+        $settings['cache']['bins']['render'] = 'cache.backend.null';
+        $settings['cache']['bins']['dynamic_page_cache'] = 'cache.backend.null'; 
+
 
 3. Deshabilitar el Cache de Twig y activar el Twig Debugging
 
