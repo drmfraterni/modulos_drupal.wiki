@@ -7,11 +7,11 @@ core/lib/Drupal/Core/Render/theme.api.php, line 713
 
 ### **Code**
 
-function hook_theme_suggestions_HOOK_alter(array &$suggestions, array $variables) {
+`function hook_theme_suggestions_HOOK_alter(array &$suggestions, array $variables) {
   if (empty($variables['header'])) {
     $suggestions[] = 'hookname__' . 'no_header';
-  }
-}
+  }`
+
 
 ## SUGERENCIA POR TIPO DE NODO
 
