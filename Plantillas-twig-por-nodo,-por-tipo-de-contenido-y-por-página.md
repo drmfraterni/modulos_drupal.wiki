@@ -1,11 +1,11 @@
-# **¿DONDE LO TENEMOS QUE METER EL HOOK?**
+## **¿DONDE LO TENEMOS QUE METER EL HOOK?**
 
-## ** File**
+### **File**
 
 core/lib/Drupal/Core/Render/theme.api.php, line 713
     Hooks and documentation related to the theme and render system.
 
-## **Code**
+### **Code**
 
 function hook_theme_suggestions_HOOK_alter(array &$suggestions, array $variables) {
   if (empty($variables['header'])) {
@@ -13,7 +13,7 @@ function hook_theme_suggestions_HOOK_alter(array &$suggestions, array $variables
   }
 }
 
-# SUGERENCIA POR TIPO DE NODO
+## SUGERENCIA POR TIPO DE NODO
 
 
 function themename_theme_suggestions_page_alter(&$suggestions, $variables) {
@@ -29,7 +29,7 @@ function themename_theme_suggestions_page_alter(&$suggestions, $variables) {
 }
 [MÁS INFORMACIÓN](https://softwinperu.com/blog/agustin-rojas-silva/plantillas-basadas-en-tipos-de-contenidos)
 
-# **SUGERENCIA DE PLANTILLA DE TWIG POR NODO**
+## **SUGERENCIA DE PLANTILLA DE TWIG POR NODO**
 
 function mytheme_theme_suggestions_node_alter(array &$suggestions, array $variables) {
   $product_types = array_keys(grnGetProducts());
@@ -39,7 +39,7 @@ function mytheme_theme_suggestions_node_alter(array &$suggestions, array $variab
   }
 }
 
-# **SUGERENCIA DE PLANTILLA DE TWIG POR PÁGINA.**
+## **SUGERENCIA DE PLANTILLA DE TWIG POR PÁGINA.**
 
 function mytheme_theme_suggestions_page_alter(array &$suggestions, array $variables) {
   $path_matcher = Drupal::service('path.matcher');
