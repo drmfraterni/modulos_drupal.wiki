@@ -42,5 +42,8 @@ SOURCE c:\TRABAJO\ojs\my_directorio\Dump20161115.sql
 
 SOURCE C:\xampp\htdocs\my_directorio\bbdd\boulderzvodrupal.sql
 
+// otra manera:
+$ mysql -u root -p boulderzvodrupal < bzalcala.sql
+
 
 
